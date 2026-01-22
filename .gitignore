@@ -144,4 +144,4 @@ vite.config.ts.timestamp-*
 .DS_Store
 # src/config/config.json
 google-services.json
-src/database/config.json
+# src/database/config.json
